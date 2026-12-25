@@ -1,0 +1,4 @@
+[submodule "Sources/libstella/stella"]
+	path = Sources/libstella/stella
+	url = https://github.com/Provenance-Emu/stella.git
+	branch = Provenance-master
